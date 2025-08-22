@@ -10,4 +10,7 @@ After creating a new Token in Kaggle (My profile -> Settings)
 
 I'm adding this code with my credentials from the Kaggle Token
 <img width="1397" height="377" alt="image" src="https://github.com/user-attachments/assets/30bdc27c-d983-4167-86f4-b2015c28464a" />
-Using this code and my 
+
+This code will download the Data as a csv
+<img width="1838" height="775" alt="image" src="https://github.com/user-attachments/assets/ee2b26be-4c01-403a-ae9c-c3a5b1edb960" />
+
